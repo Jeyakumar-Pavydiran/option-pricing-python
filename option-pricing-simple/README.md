@@ -1,6 +1,12 @@
 # Option Pricing Lab — Python
 
-An educational Python project focused on financial derivative pricing and numerical methods. It explores European, American and Asian options using the Black-Scholes model, Monte Carlo simulations and the Cox-Ross-Rubinstein binomial model.
+Quantitative finance project in Python focused on financial derivatives pricing and numerical methods.
+
+The project covers European, American and Asian option pricing using the Black-Scholes model, Monte Carlo simulations and the Cox-Ross-Rubinstein (CRR) binomial model.
+
+It also includes option Greeks, sensitivity analysis, variance reduction techniques and numerical convergence analysis.
+
+**Technologies:** Python, NumPy, SciPy and Matplotlib.
 
 The project also covers option Greeks, variance reduction techniques and numerical convergence analysis using NumPy, SciPy and Matplotlib.
 
